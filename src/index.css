@@ -1,0 +1,26 @@
+#firstTitle {
+    padding-top: 10px;
+}
+
+#heroImage {
+    border-radius: 5%;
+    height: 25rem;
+    margin-top: 7px;
+    margin-bottom: 7px;
+}
+
+.hero {
+    background-image: url("/images/Blue-white-background.png");
+    background-size: cover;
+    min-width: 100%;
+    background-position: center;
+    min-height: 75vh;
+}
+
+#heroText {
+    font-weight: 400;
+    background-color: rgb(255, 255, 255, 0.8);
+    margin-left: 6rem;
+    margin-right: 6rem;
+    border-radius: 5px;
+}
